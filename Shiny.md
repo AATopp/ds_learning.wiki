@@ -2,22 +2,22 @@
 ![Example inputs](https://github.com/AATopp/ds_learning/blob/master/Inputs1.PNG)
 ![Example inputs](https://github.com/AATopp/ds_learning/blob/master/Inputs2.PNG)
 ![Where to use inputs](https://github.com/AATopp/ds_learning/blob/master/Inputs3.PNG)
-`
 
 #### Add select input named "sex" to choose between "M" and "F"
 #### Add plot output to display top 10 most popular names
+`
 ui <- fluidPage(
   titlePanel("What's in a Name?"),
   selectInput( 'sex', 'select sex', selected = 'F', choices = c('F', 'M')),
   plotOutput('plot_top_10_names')
 )
 `
-
-`
 #### Render plot of top 10 most popular names
 #### Get top 10 names by sex and year
 #### MODIFY CODE BELOW: Filter for the selected sex
 #### Plot top 10 names by sex and year
+
+`
 server <- function(input$sex, output, session){
   output$plot_top_10_names <- renderPlot({
     top_10_names <- babynames %>% 
