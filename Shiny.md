@@ -1,5 +1,5 @@
 ## Inputs 
-- Photos
+![Example inputs](https://github.com/AATopp/ds_learning/blob/master/Inputs1.PNG)
 
 `
 ui <- fluidPage(
