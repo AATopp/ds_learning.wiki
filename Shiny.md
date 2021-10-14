@@ -1,14 +1,17 @@
 ## Inputs 
 - Photos
 
-`ui <- fluidPage(
+`
+ui <- fluidPage(
   titlePanel("What's in a Name?"),
   CODE BELOW: Add select input named "sex" to choose between "M" and "F"
   selectInput( 'sex', 'select sex', selected = 'F', choices = c('F', 'M')),
   Add plot output to display top 10 most popular names
   plotOutput('plot_top_10_names')
 )
+`
 
+`
 server <- function(input$sex, output, session){
   Render plot of top 10 most popular names
   output$plot_top_10_names <- renderPlot({
@@ -23,5 +26,8 @@ server <- function(input$sex, output, session){
       geom_col(fill = "#263e63")
   })
 }
+`
 
-shinyApp(ui = ui, server = server)` 
+`
+shinyApp(ui = ui, server = server)
+` 
