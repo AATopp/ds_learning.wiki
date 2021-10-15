@@ -33,3 +33,8 @@ server <- function(input$sex, output, session){
 `
 shinyApp(ui = ui, server = server)
 ` 
+[Outputs1](https://github.com/AATopp/ds_learning/blob/master/Outputs1.PNG)
+[Outputs2](https://github.com/AATopp/ds_learning/blob/master/Outputs2.PNG)
+[Outputs3](https://github.com/AATopp/ds_learning/blob/master/Output3.PNG)
+[Outputs4](https://github.com/AATopp/ds_learning/blob/master/Outputs4.PNG)
+[Outputs5](https://github.com/AATopp/ds_learning/blob/master/Outputs5.PNG)
