@@ -39,7 +39,7 @@ shinyApp(ui = ui, server = server)
 ![Outputs4](https://github.com/AATopp/ds_learning/blob/master/Outputs4.PNG)
 ![Outputs5](https://github.com/AATopp/ds_learning/blob/master/Outputs5.PNG)
 
-#Themes and layouts 
+# Themes and layouts 
 
 ![Layouts1](https://github.com/AATopp/ds_learning/blob/master/Layouts1.PNG)
 ![Layouts2](https://github.com/AATopp/ds_learning/blob/master/Layouts2.PNG)
